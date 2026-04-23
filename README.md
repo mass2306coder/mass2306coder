@@ -35,22 +35,8 @@ Whether it's writing code, sketching dreams, or penning thoughts — I bring pas
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mass2306coder&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mass2306coder&theme=radical" width="48%" />
-</p>
-
----
-
 ### 🌱 Quote of the Day
 > _"Stay curious. Stay bold. Stay coding."_ 🚀
-
----
-
-### 👀 Profile Views
-![Visitor Count](https://komarev.com/ghpvc/?username=mass2306coder&color=blue)
 
 ---
 
