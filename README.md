@@ -9,7 +9,7 @@
 
 ### 🧠 About Me
 
-- 🎓 MSc Bioinformatics (Final Year)  
+- 🎓 MSc Bioinformatics 
 - 🔬 Researching: NGS • Drug Discovery • AI in Healthcare  
 - 🧪 In silico vaccine design |
 - 🌟 Always curious, always learning
