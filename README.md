@@ -1,44 +1,158 @@
-<h1 align="center">Hey there! 👋 I'm Masha</h1>
+<h1 align="center">Hi 👋 I'm Masha Srinivasan</h1>
 
 <p align="center">
-  🚀 Aspiring Bioinformatics Scientist | 💻 Coder | 🧬 NGS Enthusiast <br>
-  📍 Based in Trichy, Tamil Nadu | 🌍 On a mission to transform healthcare through AI & Genomics
+<b>MSc Bioinformatics Graduate</b> • Computational Biology • Comparative Genomics • Transcriptomics • AI in Healthcare
+</p>
+
+<p align="center">
+Passionate about developing reproducible bioinformatics workflows, exploring functional genomics, and applying computational approaches to solve biological problems.
 </p>
 
 ---
 
-### 🧠 About Me
+## 👩‍🔬 About Me
 
-- 🎓 MSc Bioinformatics 
-- 🔬 Researching: NGS • Drug Discovery • AI in Healthcare  
-- 🧪 In silico vaccine design |
-- 🌟 Always curious, always learning
-
----
-
-### 😄 Fun Fact
-I'm not just a science geek — I’m a poet, an artist, a goal-getter, and a proud multitasker who dreams big and makes it happen! 🚀💪
-Whether it's writing code, sketching dreams, or penning thoughts — I bring passion into everything I do 💥  
-> **“Give me a pipette or a Python script — I’ll ace both.”**
+- 🎓 MSc in Bioinformatics
+- 🧬 Interested in **Comparative Genomics**, **Transcriptomics**, **RNA-seq**, **Functional Genomics**, and **AI-driven Drug Discovery**
+- 💻 Experienced in developing computational pipelines for biological data analysis
+- 🌱 Currently expanding my skills in **Git**, **Docker**, **Nextflow**, **Single-cell RNA-seq**, and **Multi-omics Integration**
+- 🎯 Aspiring Computational Biologist and PhD researcher
 
 ---
 
-### ⚡ Tech Stack & Tools
+## 🔬 Research Interests
 
-![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![BLAST](https://img.shields.io/badge/-BLAST-4D4D4D?style=flat-square)
-![Cytoscape](https://img.shields.io/badge/-Cytoscape-FF6F00?style=flat-square)
-
-
----
-
-### 🌱 Quote of the Day
-> _"Stay curious. Stay bold. Stay coding."_ 🚀
+- Comparative Genomics
+- Functional Genomics
+- RNA Sequencing (RNA-seq)
+- Single-cell Transcriptomics
+- Network Pharmacology
+- Molecular Docking & Drug Discovery
+- Machine Learning in Bioinformatics
+- Precision Medicine
 
 ---
 
-### ☕ Let's Connect!
-Wanna collaborate or just geek out about science & code? Let’s chat 😄
+## 🛠 Technical Skills
+
+### Programming
+
+- Python
+- R
+- C++
+- Linux (Ubuntu/WSL)
+- Bash
+
+### NGS & Genomics
+
+- FastQC
+- MultiQC
+- HISAT2
+- STAR
+- Salmon
+- featureCounts
+- StringTie
+- BLAST+
+- MEGA
+- OrthoVenn
+- Pfam
+
+### Structural Bioinformatics
+
+- AutoDock Vina
+- PyRx
+- Discovery Studio
+- PyMOL
+- UCSF Chimera
+
+### Network Biology
+
+- Cytoscape
+- STRING
+- Enrichr
+
+### Workflow & Reproducibility
+
+- Git *(Learning)*
+- GitHub
+- Docker *(Learning)*
+- Nextflow *(Learning)*
+
+---
+
+# 📌 Featured Projects
+
+## 🧬 Comparative Genomics of Pearl Millet
+
+Identification of blast resistance genes using comparative genomics and transcriptome analysis.
+
+**Tools**
+
+BLAST • HISAT2 • featureCounts • StringTie • MEGA • OrthoVenn • Pfam
+
+---
+
+## 💉 Nipah Virus Multi-Epitope Vaccine
+
+Immunoinformatics pipeline for designing a multi-epitope vaccine targeting Nipah virus.
+
+**Tools**
+
+IEDB • VaxiJen • AllerTOP • HDOCK • GROMACS • PyMOL
+
+---
+
+## 💊 AI-Based Drug Discovery Pipeline
+
+Computational pipeline integrating machine learning, molecular docking, and virtual screening.
+
+---
+
+## 🧠 Deep Learning for Metastasis Detection
+
+CNN-based classification of histopathology images integrated with network pharmacology.
+
+---
+
+## 🖥 DockBench
+
+Desktop application for molecular docking workflow management using Python and PySide6.
+
+---
+
+## 📚 Currently Learning
+
+- Git & GitHub
+- Docker
+- Nextflow
+- Snakemake
+- FAIR Data Principles
+- Single-cell RNA-seq Analysis
+- Multi-omics Integration
+- Cloud Computing for Bioinformatics
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=mass2306coder&show_icons=true&theme=tokyonight"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mass2306coder&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 📫 Connect with Me
+
+📧 Email: **YOUR EMAIL**
+
+💼 LinkedIn: **YOUR LINKEDIN**
+
+🌍 GitHub: https://github.com/mass2306coder
+
+---
+
+> *"Transforming biological data into meaningful discoveries through computational science."*
