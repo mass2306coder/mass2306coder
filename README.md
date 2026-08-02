@@ -147,9 +147,9 @@ Desktop application for molecular docking workflow management using Python and P
 
 ## 📫 Connect with Me
 
-📧 Email: **YOUR EMAIL**
+📧 Email: mashasrinivasan23@gmail.com
 
-💼 LinkedIn: **YOUR LINKEDIN**
+💼 LinkedIn: linkedin.com/in/masha-srinivasan-0064b1278
 
 🌍 GitHub: https://github.com/mass2306coder
 
