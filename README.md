@@ -73,7 +73,7 @@ Passionate about developing reproducible bioinformatics workflows, exploring fun
 
 ### Workflow & Reproducibility
 
-- Git *(Learning)*
+- Git 
 - GitHub
 - Docker *(Learning)*
 - Nextflow *(Learning)*
@@ -122,7 +122,6 @@ Desktop application for molecular docking workflow management using Python and P
 
 ## 📚 Currently Learning
 
-- Git & GitHub
 - Docker
 - Nextflow
 - Snakemake
