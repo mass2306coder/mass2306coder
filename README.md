@@ -19,6 +19,10 @@ Passionate about developing reproducible bioinformatics workflows, exploring fun
 - 🎯 Aspiring Computational Biologist and PhD researcher
 
 ---
+## 📊 GitHub Metrics
+
+<div align="center">
+  <img src="./github-metrics.svg" width="90%">
 
 ## 🔬 Research Interests
 
