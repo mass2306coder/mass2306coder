@@ -1,1 +1,66 @@
+name: Daily Isometric Contributions Image
 
+on:
+  schedule:
+    # Refresh twice daily (UTC).
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/daily-isometric-image.yml"
+      - "README.md"
+
+permissions:
+  contents: write
+
+jobs:
+  generate-image:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Masha's profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install renderer dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "playwright>=1.55,<2"
+          python -m playwright install --with-deps chromium
+
+      - name: Prepare the isometric calendar renderer
+        run: |
+          mkdir -p scripts renderer
+          curl --fail --location --silent --show-error \
+            https://raw.githubusercontent.com/nith2003m/nith2003m/main/scripts/generate_isometric.py \
+            --output scripts/generate_isometric.py
+          curl --fail --location --silent --show-error \
+            https://raw.githubusercontent.com/nith2003m/nith2003m/main/renderer/obelisk.min.js \
+            --output renderer/obelisk.min.js
+          # Keep the renderer credit accurate for this profile.
+          sed -i 's/<div id="credit">Nithish<\//<div id="credit">Masha Srinivasan<\//' scripts/generate_isometric.py
+
+      - name: Generate Masha's contribution calendar
+        env:
+          GITHUB_USERNAME: mass2306coder
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_isometric.py
+
+      - name: Publish the updated calendar image
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add isometric-contributions.png
+          if git diff --cached --quiet; then
+            echo "The contribution image is already up to date."
+          else
+            git commit -m "Update daily isometric contribution image [skip ci]"
+            git push
+          fi
