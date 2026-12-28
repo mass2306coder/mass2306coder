@@ -138,7 +138,7 @@ Desktop application for molecular docking workflow management using Python and P
 
 <img src="https://github-readme-stats.vercel.app/api?username=mass2306coder&show_icons=true&theme=tokyonight"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mass2306coder&theme=tokyonight"/>
+<img src="./isometric-contributions.png" alt="Masha Srinivasan's daily isometric GitHub contribution calendar" width="100%"/>
 
 </p>
 
